@@ -376,7 +376,7 @@ class MultiStageOutputBase<T extends Record<string, unknown>> implements Disposa
         title,
       })
     } else {
-      this.inkInstance = render(<Stages {...this.generateStagesInput()} />)
+      this.inkInstance = render(<Stages {...this.generateStagesInput()} />, {incrementalRendering: true})
     }
   }
 

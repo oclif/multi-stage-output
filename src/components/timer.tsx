@@ -3,6 +3,9 @@ import React from 'react'
 
 import {readableTime} from '../utils.js'
 
+// ink draws at most ~30 frames a second, so a 1ms tick only adds renders. 80ms matches the default stage spinner.
+const MS_INTERVAL = 80
+
 export function Timer({
   color,
   isStopped,
@@ -27,7 +30,7 @@ export function Timer({
 
     const intervalId = setInterval(() => {
         setTime(Date.now() - startTime.current);
-    }, unit === 'ms' ? 1 : 1000);
+    }, unit === 'ms' ? MS_INTERVAL : 1000);
     return () => { clearInterval(intervalId);};
   }, [isStopped, unit]);
 
