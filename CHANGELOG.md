@@ -1,3 +1,13 @@
+## [1.0.10](https://github.com/oclif/multi-stage-output/compare/1.0.9...1.0.10) (2026-12-08)
+
+
+### Performance Improvements
+
+* redraw only changed lines with ink incremental rendering ([5232fec](https://github.com/oclif/multi-stage-output/commit/5232fec9cc7dfeb81c84ad102e8d4eb550558df6))
+* tick the ms timer every 80ms instead of every 1ms ([8680669](https://github.com/oclif/multi-stage-output/commit/8680669c3956173f95d761a4984efb1de72fefca))
+
+
+
 ## [1.0.9](https://github.com/oclif/multi-stage-output/compare/1.0.8...1.0.9) (2026-10-25)
 
 
