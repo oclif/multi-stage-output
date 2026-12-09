@@ -1,3 +1,12 @@
+## [1.0.12](https://github.com/oclif/multi-stage-output/compare/1.0.11...1.0.12) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump brace-expansion from 1.1.11 to 1.1.22 ([d8766a5](https://github.com/oclif/multi-stage-output/commit/d8766a5064b713bc0b848f94c15b7d2898a2116c))
+
+
+
 ## [1.0.11](https://github.com/oclif/multi-stage-output/compare/1.0.10...1.0.11) (2026-12-09)
 
 
