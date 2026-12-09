@@ -1,3 +1,12 @@
+## [1.0.13](https://github.com/oclif/multi-stage-output/compare/1.0.12...1.0.13) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 6.0.6 to 6.0.10 ([c55568d](https://github.com/oclif/multi-stage-output/commit/c55568d68dae0cb6f1069c00c1fd1d084d3d9b8a))
+
+
+
 ## [1.0.12](https://github.com/oclif/multi-stage-output/compare/1.0.11...1.0.12) (2026-12-09)
 
 
