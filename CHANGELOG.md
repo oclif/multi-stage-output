@@ -1,3 +1,12 @@
+## [1.0.11](https://github.com/oclif/multi-stage-output/compare/1.0.10...1.0.11) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump ws from 8.21.3 to 8.23.1 ([f31c5b0](https://github.com/oclif/multi-stage-output/commit/f31c5b0ed778d8498551750d0d110844b276fe96))
+
+
+
 ## [1.0.10](https://github.com/oclif/multi-stage-output/compare/1.0.9...1.0.10) (2026-12-08)
 
 
