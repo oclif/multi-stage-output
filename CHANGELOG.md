@@ -1,3 +1,12 @@
+## [1.0.15](https://github.com/oclif/multi-stage-output/compare/1.0.14...1.0.15) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 5.7.2 to 5.7.3 ([b995879](https://github.com/oclif/multi-stage-output/commit/b995879e8a0d34f6f080573c765d4e0de81709f2))
+
+
+
 ## [1.0.14](https://github.com/oclif/multi-stage-output/compare/1.0.13...1.0.14) (2026-12-23)
 
 
