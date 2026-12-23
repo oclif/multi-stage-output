@@ -1,3 +1,12 @@
+## [1.0.14](https://github.com/oclif/multi-stage-output/compare/1.0.13...1.0.14) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([deed64d](https://github.com/oclif/multi-stage-output/commit/deed64d8fc7faa73f783392773d5ceb0077f72ec))
+
+
+
 ## [1.0.13](https://github.com/oclif/multi-stage-output/compare/1.0.12...1.0.13) (2026-12-09)
 
 
